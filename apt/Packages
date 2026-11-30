@@ -1,0 +1,74 @@
+Package: mjsnet
+Version: 1.3.0-1
+Architecture: arm64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 230034
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Breaks: omninet (<< 1.3.0-1)
+Replaces: omninet (<< 1.3.0-1)
+Filename: ./mjsnet-1.3.0-1.ubuntu.arm64.deb
+Size: 65832124
+MD5sum: 4fa188d1145e7a128224bf56bae7b3d0
+SHA1: fa643f9f5caff8e3a78689535ee24fc0c9f00932
+SHA256: df7a05aafde43ff8afc21ab262be17e264253a98ab821210ce91db35c83223f1
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsnet/
+Description: See every device on your network and what it exposes
+ MJSNet finds every device on your network, identifies its maker, model and
+ operating system, lists its open ports, checks for security issues and
+ known vulnerabilities, maps mesh networks and exports PDF, Excel and CSV.
+
+Package: mjsnet
+Version: 1.3.0-1
+Architecture: amd64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 225232
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Breaks: omninet (<< 1.3.0-1)
+Replaces: omninet (<< 1.3.0-1)
+Filename: ./mjsnet-1.3.0-1.ubuntu.amd64.deb
+Size: 69818924
+MD5sum: 71df90da13c18e4ab873b38238a5b67c
+SHA1: c6feaad8860bef6645f9974b2c524cfa2e8d673a
+SHA256: a81b9e2c30826e402aac1fea6d38999f9aa35b67556c05116dab52b1f3ff9971
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsnet/
+Description: See every device on your network and what it exposes
+ MJSNet finds every device on your network, identifies its maker, model and
+ operating system, lists its open ports, checks for security issues and
+ known vulnerabilities, maps mesh networks and exports PDF, Excel and CSV.
+
+Package: omninet
+Version: 1.3.0-1
+Architecture: arm64
+Maintainer: MJS Applications <support@mjsapps.net>
+Depends: mjsnet (= 1.3.0-1)
+Filename: ./omninet-1.3.0-1.ubuntu.arm64.deb
+Size: 800
+MD5sum: cbeb5783d46d0a3913edea0ad8420cc1
+SHA1: 18ec60db292419ef44fbdcc646ebe4d19c24c7b4
+SHA256: 2e3ef0a07c40832ce064c15f824faa4302b8dcb0d1ec50f03c12679654b11972
+Section: oldlibs
+Priority: optional
+Homepage: https://mjsapps.net/mjsnet/
+Description: transitional package: OmniNet is now MJSNet
+ OmniNet was renamed MJSNet. This empty package installs MJSNet and can be removed.
+
+Package: omninet
+Version: 1.3.0-1
+Architecture: amd64
+Maintainer: MJS Applications <support@mjsapps.net>
+Depends: mjsnet (= 1.3.0-1)
+Filename: ./omninet-1.3.0-1.ubuntu.amd64.deb
+Size: 800
+MD5sum: 1425600f48823161e835d4d2a22f8021
+SHA1: 9ca404cfc4aca762c162c7e2929dcc6dafba70cd
+SHA256: e835364c0eefabaaaae77016bffa5e6ba46309e8c27b6440619dd78c83faf9d7
+Section: oldlibs
+Priority: optional
+Homepage: https://mjsapps.net/mjsnet/
+Description: transitional package: OmniNet is now MJSNet
+ OmniNet was renamed MJSNet. This empty package installs MJSNet and can be removed.
+
